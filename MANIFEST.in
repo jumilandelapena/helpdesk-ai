@@ -1,4 +1,4 @@
-include README.rst
+include README-upstream.rst
 include CONTRIBUTING.rst
 include SECURITY.md
 include AUTHORS

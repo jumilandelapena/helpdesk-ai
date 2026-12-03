@@ -6,6 +6,11 @@ Django 6). The point of the project is the *integration*: nothing in the
 original workflow changes, every feature is a flag, failures never block a
 ticket, and the whole thing runs and is tested without an API key.
 
+This repository is a snapshot of the fork
+[jumilandelapena/django-helpdesk](https://github.com/jumilandelapena/django-helpdesk)
+(branch `ai/06-reports-showcase`). The original project's README is in
+[README-upstream.rst](README-upstream.rst).
+
 Backend: the [Claude API](https://docs.claude.com) through the official
 `anthropic` SDK (structured JSON output, prompt caching, server-side
 fallbacks). A deterministic **mock backend** answers from keyword tables when
